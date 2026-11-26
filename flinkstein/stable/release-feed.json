@@ -2,17 +2,28 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.7",
-    "date": "2026-11-17",
+    "version": "0.7.8",
+    "date": "2026-11-26",
     "notes": [
-      "Sicherheitsupdate der technischen Grundlage (Astro): behebt zwei Schwachstellen, eine bei der Auslieferung von Bildern und eine bei der Darstellung von Seiten.",
-      "Neue und geänderte Seiten können nach dem Veröffentlichen automatisch an Suchmaschinen wie Bing gemeldet werden (IndexNow), damit sie schneller in den Suchergebnissen auftauchen. Wir schalten das für Ihre Website ein. Google nutzt dieses Verfahren nicht.",
-      "Websites, die als fertige Dateien auf einem eigenen Webspace liegen: Die Adresse /admin führt jetzt direkt zur Anmeldung im Verwaltungsbereich.",
-      "Einladungen, solange der E-Mail-Versand noch im Testbetrieb läuft: „Benutzer & Rollen“ zeigt den Einladungslink zum Weitergeben an und meldet nicht mehr, die E-Mail sei verschickt worden."
+      "Neuer Besucherzähler im Verwaltungsbereich (Menüpunkt „Besucher“): Besucher und Seitenaufrufe für heute, gestern, 7 und 30 Tage und je Monat. Ohne Cookies, ohne gespeicherte IP-Adressen, ohne externen Dienst. Bots und angemeldete Benutzer zählen nicht.",
+      "Websites, die als fertige Dateien auf einem eigenen Webspace liegen, werden ebenfalls gezählt, sobald wir dort den Empfänger aktualisiert haben.",
+      "Die Vorlage für die Datenschutzerklärung enthält jetzt einen Abschnitt zur Besucherstatistik ohne Cookies.",
+      "Bei langen Website-Namen bleiben in der Kopfzeile des Verwaltungsbereichs alle Menüpunkte vollständig sichtbar."
     ],
-    "security": true
+    "security": false
   },
   "releases": [
+    {
+      "version": "0.7.8",
+      "date": "2026-11-26",
+      "notes": [
+        "Neuer Besucherzähler im Verwaltungsbereich (Menüpunkt „Besucher“): Besucher und Seitenaufrufe für heute, gestern, 7 und 30 Tage und je Monat. Ohne Cookies, ohne gespeicherte IP-Adressen, ohne externen Dienst. Bots und angemeldete Benutzer zählen nicht.",
+        "Websites, die als fertige Dateien auf einem eigenen Webspace liegen, werden ebenfalls gezählt, sobald wir dort den Empfänger aktualisiert haben.",
+        "Die Vorlage für die Datenschutzerklärung enthält jetzt einen Abschnitt zur Besucherstatistik ohne Cookies.",
+        "Bei langen Website-Namen bleiben in der Kopfzeile des Verwaltungsbereichs alle Menüpunkte vollständig sichtbar."
+      ],
+      "security": false
+    },
     {
       "version": "0.7.7",
       "date": "2026-11-17",
