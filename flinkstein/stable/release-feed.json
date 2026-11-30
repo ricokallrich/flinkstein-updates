@@ -2,14 +2,22 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.9",
+    "version": "0.7.10",
     "date": "2026-11-30",
     "notes": [
-      "Der Besucherzähler zählt nur noch Besuche, bei denen die Seite tatsächlich in einem Browser angezeigt wurde. Automatische Abrufe, die sich als Browser ausgeben, fallen damit weg. Die Zahlen sind ab jetzt niedriger und näher an der Wirklichkeit; frühere Tage bleiben unverändert."
+      "Sicherheitsupdate der Datenbank-Anbindung (mysql2): schließt eine Schwachstelle, die nur bei einer selten genutzten, nicht voreingestellten Einstellung des Datenbank-Servers greift. Wir aktualisieren vorsorglich."
     ],
-    "security": false
+    "security": true
   },
   "releases": [
+    {
+      "version": "0.7.10",
+      "date": "2026-11-30",
+      "notes": [
+        "Sicherheitsupdate der Datenbank-Anbindung (mysql2): schließt eine Schwachstelle, die nur bei einer selten genutzten, nicht voreingestellten Einstellung des Datenbank-Servers greift. Wir aktualisieren vorsorglich."
+      ],
+      "security": true
+    },
     {
       "version": "0.7.9",
       "date": "2026-11-30",
