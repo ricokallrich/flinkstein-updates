@@ -2,17 +2,22 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.8",
-    "date": "2026-11-26",
+    "version": "0.7.9",
+    "date": "2026-11-30",
     "notes": [
-      "Neuer Besucherzähler im Verwaltungsbereich (Menüpunkt „Besucher“): Besucher und Seitenaufrufe für heute, gestern, 7 und 30 Tage und je Monat. Ohne Cookies, ohne gespeicherte IP-Adressen, ohne externen Dienst. Bots und angemeldete Benutzer zählen nicht.",
-      "Websites, die als fertige Dateien auf einem eigenen Webspace liegen, werden ebenfalls gezählt, sobald wir dort den Empfänger aktualisiert haben.",
-      "Die Vorlage für die Datenschutzerklärung enthält jetzt einen Abschnitt zur Besucherstatistik ohne Cookies.",
-      "Bei langen Website-Namen bleiben in der Kopfzeile des Verwaltungsbereichs alle Menüpunkte vollständig sichtbar."
+      "Der Besucherzähler zählt nur noch Besuche, bei denen die Seite tatsächlich in einem Browser angezeigt wurde. Automatische Abrufe, die sich als Browser ausgeben, fallen damit weg. Die Zahlen sind ab jetzt niedriger und näher an der Wirklichkeit; frühere Tage bleiben unverändert."
     ],
     "security": false
   },
   "releases": [
+    {
+      "version": "0.7.9",
+      "date": "2026-11-30",
+      "notes": [
+        "Der Besucherzähler zählt nur noch Besuche, bei denen die Seite tatsächlich in einem Browser angezeigt wurde. Automatische Abrufe, die sich als Browser ausgeben, fallen damit weg. Die Zahlen sind ab jetzt niedriger und näher an der Wirklichkeit; frühere Tage bleiben unverändert."
+      ],
+      "security": false
+    },
     {
       "version": "0.7.8",
       "date": "2026-11-26",
