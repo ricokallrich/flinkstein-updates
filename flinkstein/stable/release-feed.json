@@ -2,14 +2,24 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.10",
-    "date": "2026-11-30",
+    "version": "0.7.11",
+    "date": "2026-12-02",
     "notes": [
-      "Sicherheitsupdate der Datenbank-Anbindung (mysql2): schließt eine Schwachstelle, die nur bei einer selten genutzten, nicht voreingestellten Einstellung des Datenbank-Servers greift. Wir aktualisieren vorsorglich."
+      "Sicherheitsupdate des E-Mail-Versands (nodemailer): schließt eine Schwachstelle beim Umgang mit Anhängen. Ihre Website nutzt die betroffene Funktion nicht, wir aktualisieren vorsorglich.",
+      "Das Kontaktformular gibt es jetzt auch als „Schritt für Schritt“: dieselben Felder nacheinander, mit Themen zum Antippen, Fortschrittsanzeige und weichen Übergängen. Umschalten im Editor beim Kontaktformular unter „Darstellung des Formulars“. Ohne Umschalten bleibt alles wie bisher."
     ],
     "security": true
   },
   "releases": [
+    {
+      "version": "0.7.11",
+      "date": "2026-12-02",
+      "notes": [
+        "Sicherheitsupdate des E-Mail-Versands (nodemailer): schließt eine Schwachstelle beim Umgang mit Anhängen. Ihre Website nutzt die betroffene Funktion nicht, wir aktualisieren vorsorglich.",
+        "Das Kontaktformular gibt es jetzt auch als „Schritt für Schritt“: dieselben Felder nacheinander, mit Themen zum Antippen, Fortschrittsanzeige und weichen Übergängen. Umschalten im Editor beim Kontaktformular unter „Darstellung des Formulars“. Ohne Umschalten bleibt alles wie bisher."
+      ],
+      "security": true
+    },
     {
       "version": "0.7.10",
       "date": "2026-11-30",
