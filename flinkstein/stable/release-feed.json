@@ -2,15 +2,22 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.11",
+    "version": "0.7.12",
     "date": "2026-12-02",
     "notes": [
-      "Sicherheitsupdate des E-Mail-Versands (nodemailer): schließt eine Schwachstelle beim Umgang mit Anhängen. Ihre Website nutzt die betroffene Funktion nicht, wir aktualisieren vorsorglich.",
-      "Das Kontaktformular gibt es jetzt auch als „Schritt für Schritt“: dieselben Felder nacheinander, mit Themen zum Antippen, Fortschrittsanzeige und weichen Übergängen. Umschalten im Editor beim Kontaktformular unter „Darstellung des Formulars“. Ohne Umschalten bleibt alles wie bisher."
+      "Der Verwaltungsbereich zeigt jetzt einen roten Hinweis, wenn E-Mails der Website nicht verschickt werden konnten, zum Beispiel die Benachrichtigung über eine neue Anfrage. Er nennt Zeitpunkt, Anzahl und Grund und verschwindet, sobald der Versand wieder funktioniert."
     ],
-    "security": true
+    "security": false
   },
   "releases": [
+    {
+      "version": "0.7.12",
+      "date": "2026-12-02",
+      "notes": [
+        "Der Verwaltungsbereich zeigt jetzt einen roten Hinweis, wenn E-Mails der Website nicht verschickt werden konnten, zum Beispiel die Benachrichtigung über eine neue Anfrage. Er nennt Zeitpunkt, Anzahl und Grund und verschwindet, sobald der Versand wieder funktioniert."
+      ],
+      "security": false
+    },
     {
       "version": "0.7.11",
       "date": "2026-12-02",
