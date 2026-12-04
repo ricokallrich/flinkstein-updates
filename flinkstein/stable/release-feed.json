@@ -2,14 +2,22 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.12",
-    "date": "2026-12-02",
+    "version": "0.7.13",
+    "date": "2026-12-04",
     "notes": [
-      "Der Verwaltungsbereich zeigt jetzt einen roten Hinweis, wenn E-Mails der Website nicht verschickt werden konnten, zum Beispiel die Benachrichtigung über eine neue Anfrage. Er nennt Zeitpunkt, Anzahl und Grund und verschwindet, sobald der Versand wieder funktioniert."
+      "Sicherheitsupdate des Web-Frameworks (Astro): schließt drei als mittelschwer eingestufte Schwachstellen. Nach unserer Prüfung nutzt Ihre Website die betroffenen Funktionen nicht, wir aktualisieren vorsorglich. Aussehen und Bedienung bleiben gleich."
     ],
-    "security": false
+    "security": true
   },
   "releases": [
+    {
+      "version": "0.7.13",
+      "date": "2026-12-04",
+      "notes": [
+        "Sicherheitsupdate des Web-Frameworks (Astro): schließt drei als mittelschwer eingestufte Schwachstellen. Nach unserer Prüfung nutzt Ihre Website die betroffenen Funktionen nicht, wir aktualisieren vorsorglich. Aussehen und Bedienung bleiben gleich."
+      ],
+      "security": true
+    },
     {
       "version": "0.7.12",
       "date": "2026-12-02",
