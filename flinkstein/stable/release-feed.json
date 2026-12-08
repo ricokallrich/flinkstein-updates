@@ -2,14 +2,24 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.13",
-    "date": "2026-12-04",
+    "version": "0.7.14",
+    "date": "2026-12-08",
     "notes": [
-      "Sicherheitsupdate des Web-Frameworks (Astro): schließt drei als mittelschwer eingestufte Schwachstellen. Nach unserer Prüfung nutzt Ihre Website die betroffenen Funktionen nicht, wir aktualisieren vorsorglich. Aussehen und Bedienung bleiben gleich."
+      "Sicherheitsupdate einer Hilfsbibliothek für Netzwerkverbindungen (undici), die beim Laden von Schriften genutzt wird: schließt mehrere als hoch eingestufte Schwachstellen. Wir aktualisieren vorsorglich, Aussehen und Bedienung bleiben gleich.",
+      "Feedback-Knopf für Testseiten: Solange die neue Website noch nicht für Suchmaschinen freigegeben ist, kann unten rechts ein Knopf „Feedback geben“ erscheinen. Er führt zu Ihrer Feedback-Seite, auf Wunsch mit dem angeklickten Abschnitt, und verschwindet nach dem Livegang von selbst."
     ],
     "security": true
   },
   "releases": [
+    {
+      "version": "0.7.14",
+      "date": "2026-12-08",
+      "notes": [
+        "Sicherheitsupdate einer Hilfsbibliothek für Netzwerkverbindungen (undici), die beim Laden von Schriften genutzt wird: schließt mehrere als hoch eingestufte Schwachstellen. Wir aktualisieren vorsorglich, Aussehen und Bedienung bleiben gleich.",
+        "Feedback-Knopf für Testseiten: Solange die neue Website noch nicht für Suchmaschinen freigegeben ist, kann unten rechts ein Knopf „Feedback geben“ erscheinen. Er führt zu Ihrer Feedback-Seite, auf Wunsch mit dem angeklickten Abschnitt, und verschwindet nach dem Livegang von selbst."
+      ],
+      "security": true
+    },
     {
       "version": "0.7.13",
       "date": "2026-12-04",
