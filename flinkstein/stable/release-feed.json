@@ -2,15 +2,28 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.14",
-    "date": "2026-12-08",
+    "version": "0.7.15",
+    "date": "2026-12-11",
     "notes": [
-      "Sicherheitsupdate einer Hilfsbibliothek für Netzwerkverbindungen (undici), die beim Laden von Schriften genutzt wird: schließt mehrere als hoch eingestufte Schwachstellen. Wir aktualisieren vorsorglich, Aussehen und Bedienung bleiben gleich.",
-      "Feedback-Knopf für Testseiten: Solange die neue Website noch nicht für Suchmaschinen freigegeben ist, kann unten rechts ein Knopf „Feedback geben“ erscheinen. Er führt zu Ihrer Feedback-Seite, auf Wunsch mit dem angeklickten Abschnitt, und verschwindet nach dem Livegang von selbst."
+      "Sicherheitsupdates für die Datenbank-Anbindung (mysql2) und den E-Mail-Versand (nodemailer): schließen sechs Schwachstellen, zwei davon als hoch eingestuft. Nach unserer Prüfung nutzt Ihre Website die betroffenen Funktionen nicht, wir aktualisieren vorsorglich.",
+      "Besucher: Die Zahlen lassen sich jetzt für heute, gestern, 7 Tage, 30 Tage oder 12 Monate ansehen, mit Balkendiagramm für Besucher und Seitenaufrufe je Tag.",
+      "Besucher: Mit „Diesen Browser nicht mitzählen“ nehmen Sie Ihr eigenes Gerät aus der Zählung aus, auch wenn Sie nicht angemeldet sind.",
+      "Besucher: Auf Wunsch zeigt die Statistik auch die meistbesuchten Seiten, die Herkunft, Geräte und Länder, weiterhin ohne Cookies und ohne gespeicherte IP-Adresse. Wir schalten das ein, sobald Ihre Datenschutzerklärung angepasst ist."
     ],
     "security": true
   },
   "releases": [
+    {
+      "version": "0.7.15",
+      "date": "2026-12-11",
+      "notes": [
+        "Sicherheitsupdates für die Datenbank-Anbindung (mysql2) und den E-Mail-Versand (nodemailer): schließen sechs Schwachstellen, zwei davon als hoch eingestuft. Nach unserer Prüfung nutzt Ihre Website die betroffenen Funktionen nicht, wir aktualisieren vorsorglich.",
+        "Besucher: Die Zahlen lassen sich jetzt für heute, gestern, 7 Tage, 30 Tage oder 12 Monate ansehen, mit Balkendiagramm für Besucher und Seitenaufrufe je Tag.",
+        "Besucher: Mit „Diesen Browser nicht mitzählen“ nehmen Sie Ihr eigenes Gerät aus der Zählung aus, auch wenn Sie nicht angemeldet sind.",
+        "Besucher: Auf Wunsch zeigt die Statistik auch die meistbesuchten Seiten, die Herkunft, Geräte und Länder, weiterhin ohne Cookies und ohne gespeicherte IP-Adresse. Wir schalten das ein, sobald Ihre Datenschutzerklärung angepasst ist."
+      ],
+      "security": true
+    },
     {
       "version": "0.7.14",
       "date": "2026-12-08",
