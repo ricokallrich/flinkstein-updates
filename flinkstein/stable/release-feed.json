@@ -2,14 +2,22 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.16",
+    "version": "0.7.17",
     "date": "2026-12-12",
     "notes": [
-      "Texte mit Überschriften (z. B. Datenschutz, Impressum, Ratgeber) erschienen im Editor als leeres Feld. Jetzt sind sie vollständig sichtbar und lassen sich bearbeiten, Überschriften eingeschlossen. Texte, die der Editor nicht lesen kann, sind gesperrt statt leer."
+      "Besucher: Die Details (Seiten, Herkunft, Geräte, Länder) gibt es jetzt auch für Websites, die auf einem eigenen Webspace liegen. Wir schalten sie ein, sobald Ihre Datenschutzerklärung angepasst ist."
     ],
     "security": false
   },
   "releases": [
+    {
+      "version": "0.7.17",
+      "date": "2026-12-12",
+      "notes": [
+        "Besucher: Die Details (Seiten, Herkunft, Geräte, Länder) gibt es jetzt auch für Websites, die auf einem eigenen Webspace liegen. Wir schalten sie ein, sobald Ihre Datenschutzerklärung angepasst ist."
+      ],
+      "security": false
+    },
     {
       "version": "0.7.16",
       "date": "2026-12-12",
