@@ -2,17 +2,22 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.15",
-    "date": "2026-12-11",
+    "version": "0.7.16",
+    "date": "2026-12-12",
     "notes": [
-      "Sicherheitsupdates für die Datenbank-Anbindung (mysql2) und den E-Mail-Versand (nodemailer): schließen sechs Schwachstellen, zwei davon als hoch eingestuft. Nach unserer Prüfung nutzt Ihre Website die betroffenen Funktionen nicht, wir aktualisieren vorsorglich.",
-      "Besucher: Die Zahlen lassen sich jetzt für heute, gestern, 7 Tage, 30 Tage oder 12 Monate ansehen, mit Balkendiagramm für Besucher und Seitenaufrufe je Tag.",
-      "Besucher: Mit „Diesen Browser nicht mitzählen“ nehmen Sie Ihr eigenes Gerät aus der Zählung aus, auch wenn Sie nicht angemeldet sind.",
-      "Besucher: Auf Wunsch zeigt die Statistik auch die meistbesuchten Seiten, die Herkunft, Geräte und Länder, weiterhin ohne Cookies und ohne gespeicherte IP-Adresse. Wir schalten das ein, sobald Ihre Datenschutzerklärung angepasst ist."
+      "Texte mit Überschriften (z. B. Datenschutz, Impressum, Ratgeber) erschienen im Editor als leeres Feld. Jetzt sind sie vollständig sichtbar und lassen sich bearbeiten, Überschriften eingeschlossen. Texte, die der Editor nicht lesen kann, sind gesperrt statt leer."
     ],
-    "security": true
+    "security": false
   },
   "releases": [
+    {
+      "version": "0.7.16",
+      "date": "2026-12-12",
+      "notes": [
+        "Texte mit Überschriften (z. B. Datenschutz, Impressum, Ratgeber) erschienen im Editor als leeres Feld. Jetzt sind sie vollständig sichtbar und lassen sich bearbeiten, Überschriften eingeschlossen. Texte, die der Editor nicht lesen kann, sind gesperrt statt leer."
+      ],
+      "security": false
+    },
     {
       "version": "0.7.15",
       "date": "2026-12-11",
