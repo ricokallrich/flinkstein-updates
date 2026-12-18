@@ -2,17 +2,22 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.18",
+    "version": "0.7.19",
     "date": "2026-12-18",
     "notes": [
-      "Design Kallrich: acht gezeichnete Leistungsfilme zur Auswahl, im Seitenkopf neben der Überschrift oder als eigene Sektion „Leistungsfilm“. Der Film läuft, sobald er zu sehen ist, lässt sich anhalten und zeigt ohne Animation ein Standbild.",
-      "Design Kallrich: Sektion „Startseiten-Film“ – 60 Sekunden: ein Elektrobetrieb und alle Leistungen, mit bearbeitbaren Titelzeilen, Schlussbild mit Logo und Knöpfen zum Anhalten und Neustarten.",
-      "Design Kallrich: Sektion „Google-Rezensionen“ mit Gesamtbewertung, Rezensionen im Wortlaut und Link zum Google-Eintrag. Die Texte pflegen Sie von Hand, beim Seitenaufruf wird nichts von Google geladen.",
-      "Paket für den E-Mail-Versand (nodemailer 10.6.7) aktualisiert. Die gemeldeten Lücken waren in Flinkstein nicht ausnutzbar, weil Adressen vorher streng geprüft werden."
+      "Paket für die Anmeldung (Better Auth 1.7.30) aktualisiert. Die gemeldeten Lücken betreffen Funktionen, die Flinkstein nicht nutzt (z. B. Anmeldung per Telefonnummer oder über andere Dienste). Wir aktualisieren vorsorglich."
     ],
     "security": true
   },
   "releases": [
+    {
+      "version": "0.7.19",
+      "date": "2026-12-18",
+      "notes": [
+        "Paket für die Anmeldung (Better Auth 1.7.30) aktualisiert. Die gemeldeten Lücken betreffen Funktionen, die Flinkstein nicht nutzt (z. B. Anmeldung per Telefonnummer oder über andere Dienste). Wir aktualisieren vorsorglich."
+      ],
+      "security": true
+    },
     {
       "version": "0.7.18",
       "date": "2026-12-18",
