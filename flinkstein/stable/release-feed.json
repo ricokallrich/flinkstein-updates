@@ -2,14 +2,24 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.7.19",
+    "version": "0.7.20",
     "date": "2026-12-18",
     "notes": [
-      "Paket für die Anmeldung (Better Auth 1.7.30) aktualisiert. Die gemeldeten Lücken betreffen Funktionen, die Flinkstein nicht nutzt (z. B. Anmeldung per Telefonnummer oder über andere Dienste). Wir aktualisieren vorsorglich."
+      "Design Kallrich: Der Google Tag Manager lädt erst, wenn jemand im Cookie-Banner „Analyse“ oder „Werbung“ erlaubt. Vorher gibt es keine Verbindung zu Google.",
+      "Design Kallrich: Google-Rezensionen stehen auf dem Handy in einer Reihe zum Wischen statt untereinander. Das macht die Seite deutlich kürzer."
     ],
-    "security": true
+    "security": false
   },
   "releases": [
+    {
+      "version": "0.7.20",
+      "date": "2026-12-18",
+      "notes": [
+        "Design Kallrich: Der Google Tag Manager lädt erst, wenn jemand im Cookie-Banner „Analyse“ oder „Werbung“ erlaubt. Vorher gibt es keine Verbindung zu Google.",
+        "Design Kallrich: Google-Rezensionen stehen auf dem Handy in einer Reihe zum Wischen statt untereinander. Das macht die Seite deutlich kürzer."
+      ],
+      "security": false
+    },
     {
       "version": "0.7.19",
       "date": "2026-12-18",
